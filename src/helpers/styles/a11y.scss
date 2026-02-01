@@ -1,0 +1,9 @@
+@mixin outline($color: #000, $offset: 0) {
+	&:focus-visible {
+		outline: rgba($color, 0.3) solid 3px;
+	}
+
+	&:focus-visible:active {
+		outline: rgba($color, 0.5) solid 3px;
+	}
+}
